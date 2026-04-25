@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+data/raw/
+data/processed/
+data/*.duckdb
+outputs/
+
+.DS_Store
+.streamlit/secrets.toml
